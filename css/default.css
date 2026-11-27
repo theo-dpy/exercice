@@ -1,0 +1,45 @@
+body {
+    font-family: Tahoma;
+    margin: 1%;
+}
+table {
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+}
+li {
+    margin-bottom: 15px;
+}
+.nav ul li, .nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav {
+    height: 30px;
+    line-height: 30px;
+    background: #000000;
+    margin-bottom: 15px;
+}
+
+.nav ul li a {
+    display: block;
+    float: left;
+    padding-left: 30px;
+    color: #FFFFFF;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+#ChampdeRecherche{
+    margin: 10px;
+    padding: 8px;
+}
